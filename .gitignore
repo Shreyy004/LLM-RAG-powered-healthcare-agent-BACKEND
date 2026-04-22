@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.pyc
+.env
+
+medical_rag.db
+faiss_indexes/
+uploads/
+tmp_audio/

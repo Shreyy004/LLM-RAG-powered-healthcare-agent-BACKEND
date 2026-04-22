@@ -1,0 +1,16 @@
+MEDICAL_FINDINGS = [
+    "Chest X-ray",
+    "Normal chest X-ray",
+    "Pneumonia",
+    "Lung opacity",
+    "Pleural effusion",
+    "Cardiomegaly",
+    "Enlarged heart",
+    "Pulmonary edema",
+    "Fracture",
+    "Bone abnormality",
+    "Brain MRI",
+    "Ischemic stroke",
+    "Hemorrhage",
+    "Tumor mass",
+]
